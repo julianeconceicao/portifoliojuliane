@@ -1988,3 +1988,10 @@ span {
         transform: none;
     }
 }
+
+.cert-thumb[alt="Registro Profissional CRT-BA"] {
+  background-color: #ffffff;
+  padding: 12px;
+  border-radius: 8px;
+  object-fit: contain;
+}
